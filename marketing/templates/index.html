@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Conteúdo</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+</head>
+<body>
+    <div class="container py-5">
+        <h1>Gerador de Conteúdos</h1>
+        <hr>
+        <br>
+    </div>
+    <div class="container">
+        <form method="post">
+            {% csrf_token %}
+            <div class="row vh-md-100">
+               
+                    <div class="mb-3">
+                        <label for="tema" class="form-label h3">Tema ou tópico: </label>
+                        <input type="text" name="tema" class="form-control" placeholder="Ex: saúde mental, alimentação saudável, prevenção, etc.">
+                    </div>
+               
+            </div>
+            <div class="row vh-md-100">
+                <div class="col-md-6 d-flex">
+                    <div class="mb-3">
+                        <label for="plataforma" class="form-label h3">Plataforma de destino: </label>
+                        <div class="mb-3 form-check">
+                            <input name="plataforma" class="form-check-input" type="checkbox" value="Instagram" id="flexCheckDefault">
+                            <label class="form-check-label" for="flexCheckDefault">
+                                Instagram
+                            </label>
+                        </div>                  
+                        <div class="mb-3 form-check">
+                            <input name="plataforma" class="form-check-input" type="checkbox" value="Linkedin" id="flexCheckDefault">
+                            <label class="form-check-label" for="flexCheckDefault">
+                                Linkedin
+                            </label>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input name="plataforma" class="form-check-input" type="checkbox" value="Blog" id="flexCheckDefault">
+                            <label class="form-check-label" for="flexCheckDefault">
+                                Blog
+                            </label>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input name="plataforma" class="form-check-input" type="checkbox" value="E-mail" id="flexCheckDefault">
+                            <label class="form-check-label" for="flexCheckDefault">
+                                E-mail
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 d-flex">
+                    <div class="mb-3">
+                        <label class="h3" for="tom">Tom da Mensagem</label>
+                            <div class="mb-3 form-check">
+                            <input name="tom" class="form-check-input" type="checkbox" value="informativo" id="flexCheckDefault">
+                            <label class="form-check-label" for="flexCheckDefault">
+                                Informativo
+                            </label>
+                        </div>  
+                        <div class="mb-3 form-check">
+                            <input name="tom" class="form-check-input" type="checkbox" value="inspirador" id="flexCheckDefault">
+                            <label class="form-check-label" for="flexCheckDefault">
+                                Inspirador
+                            </label>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input name="tom" class="form-check-input" type="checkbox" value="urgente" id="flexCheckDefault">
+                            <label class="form-check-label" for="flexCheckDefault">
+                                Urgente
+                            </label>
+                        </div>  
+                        <div class="mb-3 form-check">
+                            <input name="tom" class="form-check-input" type="checkbox" value="informal" id="flexCheckDefault">
+                            <label class="form-check-label" for="flexCheckDefault">
+                                Informal
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+             <div class="row vh-md-100">
+                <div class="col-md-6 d-flex">
+                    <div class="mb-3">
+                        <label class="h3" for="comprimento">Comprimento do texto: </label>
+                            <div class="mb-3 form-check">
+                            <input name="comprimento" class="form-check-input" type="checkbox" value="curto" id="flexCheckDefault">
+                            <label class="form-check-label" for="flexCheckDefault">
+                                Curto
+                            </label>
+                        </div>    
+                        <div class="mb-3 form-check">
+                            <input name="comprimento" class="form-check-input" type="checkbox" value="médio" id="flexCheckDefault">
+                            <label class="form-check-label" for="flexCheckDefault">
+                                Médio
+                            </label>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input name="comprimento" class="form-check-input" type="checkbox" value="longo" id="flexCheckDefault">
+                            <label class="form-check-label" for="flexCheckDefault">
+                                Longo
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 d-flex">
+                    <div class="mb-3">
+                        <label class="h3" for="publico" class="form-label h3">Público alvo: </label>
+                        <div class="mb-3 form-check">
+                            <input name="publico" class="form-check-input" type="checkbox" value="geral" id="flexCheckDefault">
+                            <label class="form-check-label" for="flexCheckDefault">
+                                Geral
+                            </label>
+                        </div>  
+                        <div class="mb-3 form-check">
+                            <input name="publico" class="form-check-input" type="checkbox" value="jovens adultos" id="flexCheckDefault">
+                            <label class="form-check-label" for="flexCheckDefault">
+                                Jovens Adultos
+                            </label>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input name="publico" class="form-check-input" type="checkbox" value="adolescentes" id="flexCheckDefault">
+                            <label class="form-check-label" for="flexCheckDefault">
+                                Adolescentes
+                            </label>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input name="publico" class="form-check-input" type="checkbox" value="idosos" id="flexCheckDefault">
+                            <label class="form-check-label" for="flexCheckDefault">
+                                Idosos
+                            </label>
+                        </div>
+                    </div>
+                </div>
+             </div>
+            <div class="row vh-md-100">
+                
+                    <div class="mb-3">
+                        <label for="tema" class="form-label h3">Palavras chave: </label>
+                        <textarea name="palavrasChave" class="form-control" rows="3" placeholder="Ex: bem-estar, medicina preventiva ..."></textarea>
+                    </div>
+                
+            </div>
+            <button type="submit" class="btn btn-primary">Enviar</button>
+        </form>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"></script>
+</body>
+</html>
